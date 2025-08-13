@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import '../public/css/3ec4d95476906065.css';
+import '../public/css/da0a23c3c9455098.css';
+import '../public/css/f6cd548b3e80e0db.css';
+import '../public/css/styled-components-dump-home.css';
+import "../public/css/pricing.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
